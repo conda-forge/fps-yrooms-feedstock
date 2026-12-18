@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.5"
+  version: "0.2.6"
 
 package:
   name: fps-yrooms
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-yrooms/fps_yrooms-${{ version }}.tar.gz
-    sha256: 3de20fe2fb93e8eb31e3755ef5bd9f63e36258678a99681b92fe10d2ca2b32c7
+    sha256: ca0a450200b86684d14f7559c8b55147becfc8c2e8340ec6b537c85916ca4987
 
 build:
   noarch: python
@@ -27,7 +27,7 @@ requirements:
     - anyio
     - fps
     - jupyter_ydoc >=3.4.0,<5.0.0
-    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-api >=0.15.0,<0.17.0
     - jupyverse-contents >=0.1.0,<0.2.0
     - jupyverse-file-id >=0.1.0,<0.2.0
     - jupyverse-yrooms >=0.1.1,<0.2.0
